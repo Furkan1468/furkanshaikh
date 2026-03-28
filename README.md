@@ -1,3 +1,3 @@
 # furkanshaikh
 This is my first Git Repository
-Authot - furkan shaikh
+Author - furkan shaikh
